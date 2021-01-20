@@ -2,6 +2,14 @@
   "name": "SchulHack",
   "version": "0.0.1",
   "private": true,
+  "homepage": "https://gitlab.com/wir3va/schulhack",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/wir3va/schulhack.git"
+  },
+  "bugs": {
+    "url": "https://gitlab.com/wir3va/schulhack/-/issues"
+  },
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",

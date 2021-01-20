@@ -1,1 +1,46 @@
-# SchulHack
+<h1 align="center">Welcome to SchulHack 👋</h1>
+<p>
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-blue.svg?cacheSeconds=2592000" />
+  <a href="#" target="_blank">
+    <img alt="License: GPL" src="https://img.shields.io/badge/License-GPL-yellow.svg" />
+  </a>
+</p>
+
+> A react native app to show the substitutionplan and tasks from iserv
+
+### 🏠 [Homepage](https://gitlab.com/wir3va/schulhack)
+
+## Install
+
+```sh
+yarn install
+```
+
+## Usage
+
+```sh
+yarn run start
+```
+
+## Run tests
+
+```sh
+yarn run test
+```
+
+## Author
+
+👤 **Lea Lohrie**
+
+* Github: [@wir3va](https://github.com/wir3va)
+
+## 🤝 Contributing
+
+Contributions, issues and feature requests are welcome!<br />Feel free to check [issues page](https://gitlab.com/wir3va/schulhack/-/issues). You can also take a look at the [contributing guide](https://gitlab.com/wir3va/schulhack/blob/master/CONTRIBUTING.md).
+
+## Show your support
+
+Give a ⭐️ if this project helped you!
+
+***
+_This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
