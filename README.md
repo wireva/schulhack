@@ -33,6 +33,7 @@ yarn run test
 👤 **Lea Lohrie**
 
 * Github: [@wir3va](https://github.com/wir3va)
+* Gitlab: [@wir3va](https://gitlab.com/wir3va)
 
 ## 🤝 Contributing
 
