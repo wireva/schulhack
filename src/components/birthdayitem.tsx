@@ -1,46 +1,49 @@
 'use strict';
 
-import { Text, StyleSheet, View, ViewStyle, TextStyle, Task, Pressable } from 'react-native';
+import {Text, StyleSheet, View, ViewStyle, TextStyle} from 'react-native';
 import React from 'react';
-import { Tag } from './tag'
-import { useTheme } from '../theme/themeprovider';
-import FontAwesome5 from 'react-native-vector-icons/FontAwesome5';
+import {useTheme} from '../theme/themeprovider';
+import {Birthday} from '../iservscrapping/types';
 
-export const BirthdayItem = (props) => {
-    const { colors, isDark } = useTheme();
+export const BirthdayItem = (props: {data: Birthday}) => {
+  const {colors, isDark} = useTheme();
 
-    interface Style {
-        itemContainer: ViewStyle;
-        itemTitle: TextStyle;
-        itemContent: TextStyle;
-    }
-    const styles = StyleSheet.create<Style>({
-        itemContainer: {
-            backgroundColor: props.highlighted ? colors.primary : colors.background2,
-            padding: 20,
-            borderRadius: 8, 
-            margin: 8
-        },
-        itemTitle: {
-            fontSize: 20,
-            fontWeight: '600',
-            color: colors.text,
-        },
-        itemContent: {
-            fontSize: 16,
-            fontWeight: '600',
-            color: colors.text,
-        },
-    });
+  interface Style {
+    itemContainer: ViewStyle;
+    itemTitle: TextStyle;
+    itemContent: TextStyle;
+  }
 
-    return (
-        <View style={styles.itemContainer}>
-            <Text style={styles.itemTitle}>{props.name}</Text>
-            <Text style={styles.itemContent}>{props.date}</Text>
-        </View>
-    );
-}
+  let highlight = props.data.when === 'heute';
 
+  const styles = StyleSheet.create<Style>({
+    itemContainer: {
+      backgroundColor: highlight ? colors.primary : colors.background2,
+      padding: 20,
+      borderRadius: 8,
+      margin: 10,
+      marginBottom: 0,
+    },
+    itemTitle: {
+      fontSize: 20,
+      fontWeight: '600',
+      color: colors.text,
+    },
+    itemContent: {
+      fontSize: 16,
+      fontWeight: '600',
+      color: colors.text,
+    },
+  });
 
+  return (
+    <View style={styles.itemContainer}>
+      <Text style={styles.itemTitle}>{props.data.name}</Text>
+      <Text style={styles.itemContent}>
+        wird {props.data.when} {props.data.becomes}
+      </Text>
+    </View>
+  );
+};
 
 export default BirthdayItem;
