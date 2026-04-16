@@ -8,8 +8,6 @@ A react native app to show the substitutionplan and tasks from iserv
 </p>
 </div>
 
-### 🏠 [Homepage](https://schulhack.tk)
-
 ## Install
 
 You can find this app on fdroid and the play store. You can also build it yourself. To do so, follow these steps:
@@ -32,8 +30,8 @@ cp gradle.properties.example gradle.properties
 
 👤 **Lea Lohrie**
 
-* Github: [@wir3va](https://github.com/wir3va)
-* Gitlab: [@wir3va](https://gitlab.com/wir3va)
+* Github: [@wireva](https://github.com/wireva)
+* Gitlab: [@wireva](https://gitlab.com/wireva)
 
 ## 🤝 Contributing
 
